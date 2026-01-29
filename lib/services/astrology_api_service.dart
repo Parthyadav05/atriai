@@ -82,7 +82,6 @@ class AstrologyApiService {
       // Check for sandbox mode limitation
       if (response.body.contains('sandbox mode')) {
         print('Prokerala Sandbox Mode: Only January 1st dates allowed in free trial');
-        print('Falling back to local astronomical calculations...');
       }
       throw Exception('API Error: ${response.statusCode}');
     }
